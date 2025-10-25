@@ -91,11 +91,11 @@
             buttonDelMachine.UseVisualStyleBackColor = true;
             buttonDelMachine.Click += ButtonRemoveMachine_Click;
             // 
-            // maskedTextBox
+            // maskedTextBoxPosition
             // 
             maskedTextBoxPosition.Location = new Point(19, 206);
             maskedTextBoxPosition.Mask = "00";
-            maskedTextBoxPosition.Name = "maskedTextBox";
+            maskedTextBoxPosition.Name = "maskedTextBoxPosition";
             maskedTextBoxPosition.Size = new Size(181, 23);
             maskedTextBoxPosition.TabIndex = 3;
             maskedTextBoxPosition.ValidatingType = typeof(int);
@@ -121,35 +121,36 @@
             buttonAddMachine.UseVisualStyleBackColor = true;
             buttonAddMachine.Click += ButtonAddMachine_Click;
             // 
-            // comboBox1
+            // comboBoxSelectorCompany
             // 
             comboBoxSelectorCompany.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             comboBoxSelectorCompany.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxSelectorCompany.FormattingEnabled = true;
             comboBoxSelectorCompany.Items.AddRange(new object[] { "Хранилище" });
             comboBoxSelectorCompany.Location = new Point(19, 22);
-            comboBoxSelectorCompany.Name = "comboBox1";
+            comboBoxSelectorCompany.Name = "comboBoxSelectorCompany";
             comboBoxSelectorCompany.Size = new Size(181, 23);
             comboBoxSelectorCompany.TabIndex = 0;
             comboBoxSelectorCompany.SelectedIndexChanged += ComboBoxSelectorCompany_SelectedIndexChanged;
+            comboBoxSelectorCompany.Click += ComboBoxSelectorCompany_SelectedIndexChanged;
             // 
-            // pictureBox1
+            // pictureBox
             // 
             pictureBox.Dock = DockStyle.Fill;
             pictureBox.Location = new Point(0, 0);
-            pictureBox.Name = "pictureBox1";
+            pictureBox.Name = "pictureBox";
             pictureBox.Size = new Size(710, 559);
             pictureBox.TabIndex = 1;
             pictureBox.TabStop = false;
             // 
-            // FormCarCollection
+            // FormMachineCollection
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(922, 559);
             Controls.Add(pictureBox);
             Controls.Add(groupBoxTools);
-            Name = "FormCarCollection";
+            Name = "FormMachineCollection";
             Text = "Коллекция машин";
             groupBoxTools.ResumeLayout(false);
             groupBoxTools.PerformLayout();
